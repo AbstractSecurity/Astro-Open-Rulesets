@@ -7,6 +7,7 @@ rule AppleProcessHub_BashStage2_Exfil {
         file_type = "Stage 2 exfil"
         threat_type = "macOS infostealer"
         confidence = "high"
+        severity = "high"
         sample = "639e824e329c429a53d0e64f3a4f254131443a669da93a59a755fb7171d49745"
         reference = "https://www.virustotal.com/gui/file/639e824e329c429a53d0e64f3a4f254131443a669da93a59a755fb7171d49745"
 

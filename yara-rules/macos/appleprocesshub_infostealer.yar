@@ -7,6 +7,7 @@ rule AppleProcessHub_Structural {
         file_type = "Mach-O 64-bit"
         threat_type = "macOS stealer"
         confidence = "high"
+        severity = "high"
         sample = "3f86c4cc956a6df5ddfad5d03334ece07e78351dec3ca62390f203f82675e00f"
         reference = "https://www.virustotal.com/gui/file/3f86c4cc956a6df5ddfad5d03334ece07e78351dec3ca62390f203f82675e00f"
 
